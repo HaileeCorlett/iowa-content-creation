@@ -6,7 +6,7 @@
 The page being tested is the homepage of Heartland Behind The Lens, an Iowa wedding content creation website. The single element being changed is the main homepage headline.
 
 - **Version A (Original):** "Iowa wedding content creator"
-- **Version B (Variant):** "Iowa Wedding Content Creator: Relive Your Day, Instantly"
+- **Version B (Variant):** "Relive Your Day, Instantly"
 
 All other homepage elements, including the subheading, buttons, layout, and content, will remain the same. This will allow me to isolate the effect of the headline wording.
 
